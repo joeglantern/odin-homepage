@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <title>joeglantern, web projects</title>
+    <meta name="description" content="Six web projects by joeglantern, with their pages and their code.">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600&amp;family=Rokkitt:wght@700&amp;display=swap">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true">
+      <symbol id="github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+      <symbol id="open" viewBox="0 0 16 16"><path d="M6.5 2.5H2.5V13.5H13.5V9.5M9 2.5H13.5V7M13.5 2.5L7 9" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="list" viewBox="0 0 16 16"><path d="M1.5 3H14.5V13H1.5ZM1.5 6.2H14.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    </svg>
+    <main>
+      <div class="intro">
+        <div class="light"></div>
+        <div class="portrait">
+          <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="images/lantern-swinging.svg">
+            <img src="images/lantern.svg" width="500" height="550" alt="A green storm lantern, lit, hanging from a hook">
+          </picture>
+          <h1>joeglantern</h1>
+        </div>
+        <section class="about" aria-labelledby="about">
+          <h2 id="about">About me</h2>
+          <p>I’m working through The Odin Project, a free course in web development. The six projects below come from it. Each one is HTML, CSS and JavaScript, with no framework, and each one works with a keyboard and fits a phone. Open a project to try it, or read its code on GitHub.</p>
+          <ul class="links">
+            <li><a href="https://github.com/joeglantern" aria-label="joeglantern on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+          </ul>
+        </section>
+      </div>
+      <section class="work" aria-labelledby="work">
+        <h2 id="work">My work</h2>
+        <ul class="cards">
+          <li class="card">
+            <picture>
+              <source media="(max-width: 37.5rem)" srcset="images/tins-phone-480.webp 480w, images/tins-phone-960.webp 960w" sizes="calc(100vw - 2.5rem)">
+              <img src="images/tins-wide-480.webp" srcset="images/tins-wide-480.webp 480w, images/tins-wide-960.webp 960w" sizes="(max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="Three Tins home page: a three-tier steel lunch tin beside the words Lunch in three tins">
+            </picture>
+            <h3>Three Tins</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-restaurant-page" aria-label="Three Tins, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-restaurant-page/" aria-label="Three Tins, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>A made-up restaurant that packs lunch in a steel tin. Each page is its own JavaScript module.</p>
+          </li>
+          <li class="card">
+            <picture>
+              <source media="(max-width: 37.5rem)" srcset="images/weather-phone-480.webp 480w, images/weather-phone-960.webp 960w" sizes="calc(100vw - 2.5rem)">
+              <img src="images/weather-wide-480.webp" srcset="images/weather-wide-480.webp 480w, images/weather-wide-960.webp 960w" sizes="(max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="Weather page: two socks on a washing line and a basket of clothes under it">
+            </picture>
+            <h3>Weather</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-weather" aria-label="Weather, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-weather/" aria-label="Weather, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>Type a town and the week’s clothes hang on a washing line, pushed by the wind there.</p>
+          </li>
+          <li class="card">
+            <picture>
+              <source media="(max-width: 37.5rem)" srcset="images/todo-phone-480.webp 480w, images/todo-phone-960.webp 960w" sizes="calc(100vw - 2.5rem)">
+              <img src="images/todo-wide-480.webp" srcset="images/todo-wide-480.webp 480w, images/todo-wide-960.webp 960w" sizes="(max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="To-do page: a green route line with a van waiting at the first stop">
+            </picture>
+            <h3>To-dos</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-todo-list" aria-label="To-dos, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-todo-list/" aria-label="To-dos, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>Each list is a bus route and each job is a stop on it. The van waits at the next one.</p>
+          </li>
+          <li class="card">
+            <picture>
+              <source media="(max-width: 37.5rem)" srcset="images/noughts-phone-480.webp 480w, images/noughts-phone-960.webp 960w" sizes="calc(100vw - 2.5rem)">
+              <img src="images/noughts-wide-480.webp" srcset="images/noughts-wide-480.webp 480w, images/noughts-wide-960.webp 960w" sizes="(max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="Finished tic tac toe game on a checked cloth, played with bottle tops and lolly sticks">
+            </picture>
+            <h3>Tic tac toe</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-tic-tac-toe" aria-label="Tic tac toe, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-tic-tac-toe/" aria-label="Tic tac toe, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>Two people share one screen, with bottle tops against lolly sticks.</p>
+          </li>
+          <li class="card">
+            <picture>
+              <img src="images/etch-wide-480.webp" srcset="images/etch-wide-480.webp 480w, images/etch-wide-960.webp 960w" sizes="(max-width: 37.5rem) calc(100vw - 2.5rem), (max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="Red sketch pad with a square spiral drawn on its grey screen">
+            </picture>
+            <h3>Etch-a-Sketch</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-etch-a-sketch" aria-label="Etch-a-Sketch, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-etch-a-sketch/" aria-label="Etch-a-Sketch, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>A sketch pad with three pens. Draw with a mouse, a finger or the arrow keys.</p>
+          </li>
+          <li class="card">
+            <picture>
+              <source media="(max-width: 37.5rem)" srcset="images/library-phone-480.webp 480w, images/library-phone-960.webp 960w" sizes="calc(100vw - 2.5rem)">
+              <img src="images/library-wide-480.webp" srcset="images/library-wide-480.webp 480w, images/library-wide-960.webp 960w" sizes="(max-width: 62.5rem) 43vw, 22rem" width="960" height="701" alt="Library page: coloured book spines in two piles on a shelf">
+            </picture>
+            <h3>Library</h3>
+            <ul class="links">
+              <li><a href="https://github.com/joeglantern/odin-library" aria-label="Library, code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg></a></li>
+              <li><a class="open" href="https://joeglantern.github.io/odin-library/" aria-label="Library, open the page"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#open"></use></svg></a></li>
+            </ul>
+            <p>Books to read in one pile and books you have read in the other. Thicker spines have more pages.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <section class="contact" aria-labelledby="contact">
+        <div class="words">
+          <h2 id="contact">Contact me</h2>
+          <p>GitHub is the best place to find me. If something in a project is broken, open an issue on its page there.</p>
+          <ul>
+            <li><a href="https://github.com/joeglantern"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#github"></use></svg>github.com/joeglantern</a></li>
+            <li><a href="https://github.com/joeglantern?tab=repositories"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#list"></use></svg>All my projects</a></li>
+          </ul>
+        </div>
+        <picture>
+          <source media="(max-width: 62.5rem)" srcset="images/door-tall.svg" width="480" height="520">
+          <img src="images/door.svg" width="800" height="600" alt="A green door standing open, with light falling out and a lit lantern beside it">
+        </picture>
+      </section>
+    </footer>
+  </body>
+</html>

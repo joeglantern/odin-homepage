@@ -1,0 +1,407 @@
+:root {
+  --ink: #1c2a22;
+  --leaf: #0f6b41;
+  --light: #ffcd38;
+  --edge: clamp(1.25rem, 6vw, 5rem);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  overscroll-behavior: none;
+}
+
+body {
+  background: #fff;
+  color: var(--ink);
+  font: 400 1.0625rem/1.55 "Albert Sans", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Rokkitt", serif;
+  font-weight: 700;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 2.25rem;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* Leaves room round a link when the Tab key scrolls to it. */
+a {
+  color: inherit;
+  scroll-margin: 2rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* A row of icons that are links. Each is 44px, which is a comfortable size for a thumb. */
+.links {
+  display: flex;
+}
+
+.links a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.links svg {
+  width: 1.5rem;
+  fill: currentColor;
+}
+
+.links a:focus-visible {
+  outline-offset: -3px;
+}
+
+.links a:hover {
+  color: var(--leaf);
+}
+
+/* The top: a picture, a name, and a card that tucks in behind the picture. */
+.intro {
+  --pic: min(42vw, 30.25rem);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: var(--pic) minmax(0, 1fr);
+  padding: 3.4rem max(var(--edge), 50% - 40rem + var(--edge)) 4.5rem;
+}
+
+.light {
+  position: absolute;
+  z-index: -2;
+  inset: -3rem 0 auto;
+  height: calc(var(--pic) * 1.1 + 9.4rem);
+  background: var(--light);
+  clip-path: polygon(0 0, 100% 0, 100% 58%, 0 100%);
+  transform-origin: 30% 0;
+}
+
+.portrait {
+  position: relative;
+  container-type: inline-size;
+  box-shadow: 0 0.2rem 0.6rem rgb(28 42 34 / 28%);
+}
+
+h1 {
+  position: absolute;
+  inset: auto -1rem 0.5cqi;
+  font-size: 18cqi;
+  line-height: 1;
+  text-align: center;
+}
+
+.about {
+  z-index: -1;
+  display: flex;
+  flex-direction: column;
+  margin: 3.4rem 0 2.6rem;
+  padding: 2.5rem 2.5rem 1.5rem 2rem;
+  background: #fff;
+  box-shadow: 0 0.2rem 0.6rem rgb(28 42 34 / 28%);
+}
+
+.about p {
+  max-width: 34rem;
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+
+.about .links {
+  justify-content: flex-end;
+  margin-top: auto;
+}
+
+.about .links svg {
+  width: 2rem;
+}
+
+/* The work. */
+.work {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 var(--edge) 4rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.6rem;
+  margin-top: 1rem;
+}
+
+.card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto 1fr;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 0.2rem 0.5rem rgb(28 42 34 / 28%);
+}
+
+.card picture {
+  position: relative;
+  grid-column: 1 / -1;
+  overflow: hidden;
+}
+
+/* The lantern's light runs along the picture you are on. */
+.card picture::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 0.6rem;
+  background: var(--light);
+  border-top: 3px solid var(--ink);
+  transform: translateY(calc(100% + 2px));
+  transition: transform 260ms ease-in;
+}
+
+.card:is(:hover, :focus-within) picture::after {
+  transform: none;
+  transition: transform 160ms ease-out;
+}
+
+.card h3 {
+  padding: 0.5rem 0 0.4rem 1.4rem;
+  font-size: 1.5rem;
+}
+
+.card .links {
+  padding: 0.4rem 0.7rem 0 0;
+}
+
+.card p {
+  grid-column: 1 / -1;
+  align-self: start;
+  padding: 0 1.4rem 1.6rem;
+}
+
+/* The picture opens the project too, without a second stop for the Tab key. */
+.open::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 960 / 701;
+}
+
+/* Contact. */
+footer {
+  background: var(--light);
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+  gap: 2.5rem;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 3.75rem var(--edge);
+}
+
+.contact p {
+  max-width: 24rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.contact li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+.contact li svg {
+  flex: none;
+  width: 1.5rem;
+  fill: currentColor;
+}
+
+.contact li a:hover {
+  text-decoration-thickness: 3px;
+}
+
+/* Tablet: the name moves beside the picture, and the words wrap around it. */
+@media (max-width: 62.5rem) {
+  .intro {
+    --pic: 45vw;
+    display: block;
+    padding: 5vw 12vw 3rem 4vw;
+  }
+
+  .light {
+    height: calc(61vw + 3rem);
+    clip-path: polygon(0 0, 100% 0, 100% 60%, 0 100%);
+  }
+
+  .portrait {
+    width: var(--pic);
+  }
+
+  h1 {
+    inset: 3cqi auto auto 104cqi;
+    font-size: 20cqi;
+  }
+
+  .about {
+    display: block;
+    margin: calc(13vw - var(--pic) * 1.1) 0 0 6vw;
+    padding: 3rem 2rem 1rem;
+  }
+
+  .about::before {
+    content: "";
+    float: left;
+    width: calc(var(--pic) - 6vw - 2rem + 1.5rem);
+    height: calc(var(--pic) * 1.1 - 13vw - 3rem + 1rem);
+  }
+
+  .about h2 {
+    text-align: center;
+  }
+
+  .about p {
+    max-width: none;
+    font-size: 1.0625rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem;
+  }
+
+  .contact {
+    grid-template-columns: minmax(0, 1fr) 40vw;
+    padding-right: 4vw;
+  }
+}
+
+/* Phone: one column, with the headings in the middle. */
+@media (max-width: 37.5rem) {
+  .intro {
+    --pic: calc(100vw - 4rem);
+    padding: 1.5rem 1.25rem 2.75rem;
+  }
+
+  .light {
+    height: calc(var(--pic) * 1.1 + 4rem);
+    clip-path: polygon(0 0, 100% 0, 100% 72%, 0 100%);
+  }
+
+  .portrait {
+    margin: 0 auto;
+  }
+
+  h1 {
+    inset: auto -1rem 0.5cqi;
+    font-size: 18cqi;
+  }
+
+  .about {
+    margin: 1.75rem 0 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .about::before {
+    content: none;
+  }
+
+  .about .links {
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+
+  h2,
+  .about p,
+  .words {
+    text-align: center;
+  }
+
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+
+  .work {
+    padding-bottom: 2.75rem;
+  }
+
+  .contact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding: 2.5rem 0 0;
+  }
+
+  .words {
+    padding: 0 1.25rem;
+  }
+
+  .contact p {
+    max-width: none;
+  }
+}
+
+/* When the page opens, the lantern settles on its hook and its light settles with it. */
+@media (prefers-reduced-motion: no-preference) {
+  .light {
+    animation: settle 2.6s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: skewY(1.4deg);
+  }
+
+  25% {
+    transform: skewY(-1deg);
+  }
+
+  50% {
+    transform: skewY(0.6deg);
+  }
+
+  75% {
+    transform: skewY(-0.3deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card picture::after,
+  .card:is(:hover, :focus-within) picture::after {
+    transition: none;
+  }
+}
