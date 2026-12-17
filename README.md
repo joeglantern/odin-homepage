@@ -1,5 +1,7 @@
 # joeglantern
 
+Live: https://joeglantern.github.io/odin-homepage/
+
 A homepage for six of my projects, with their pages and their code. It is one HTML file and one stylesheet, with no JavaScript.
 
 The layout changes at 1000 and 600 pixels, and it works from 320 pixels up. `picture` gives phones a closer crop of each project, and `srcset` gives each screen the smallest picture that stays sharp.
