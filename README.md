@@ -2,7 +2,7 @@
 
 Live: https://joeglantern.github.io/odin-homepage/
 
-A homepage for my projects from The Odin Project, newest first, with their pages and their code. It is one HTML file and one stylesheet, with no JavaScript.
+A homepage for my projects from The Odin Project, newest first, with their pages and their code. It is one HTML file and one stylesheet. Its only script is Cloudflare Web Analytics, which counts visits without cookies.
 
 The layout changes at 1000 and 600 pixels, and it works from 320 pixels up. `picture` gives phones a closer crop of some projects, and `srcset` gives each screen the smallest picture that stays sharp.
 
